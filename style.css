@@ -1,0 +1,94 @@
+body {
+    background-color: #10251d;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+
+/* ცხრილი */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* მენიუს ღილაკები */
+th {
+    padding: 15px 10px;
+}
+
+/* მენიუს ბმულები */
+th a {
+    color: #f1bb09;
+    text-decoration: none;
+    font-size: 27px;
+    transition: 0.3s;
+}
+
+/* მაუსის მიტანის ეფექტი */
+th a:hover {
+    color: rgb(243, 237, 237);
+}
+
+/* ლოგო */
+th img {
+    display: block;
+    margin: auto;
+    width: 400px;
+}
+
+
+img {
+/*ფანქეიქის ფოტო */
+    display: block;
+    margin: auto;
+    width: 800px;
+    
+}
+/* ABOUT US SECTION */
+h1 {
+   
+    color: white;
+    padding: 50px 30px;
+    text-align: center;
+    margin:  auto;
+    max-width: 900px;
+    border-radius: 15px; 
+}
+p {
+    color: white;
+    padding: 90px 50px;
+    text-align: center;
+    margin:  auto;
+    max-width: 900px;
+    border-radius: 15px; 
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+table {
+    border-bottom: 2px solid #d4d137;
+}
